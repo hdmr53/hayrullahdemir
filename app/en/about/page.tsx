@@ -324,6 +324,31 @@ export default function AboutPage() {
         </Reveal>
       </section>
 
+      {/* CV */}
+      <section className="mx-auto max-w-6xl px-6 pb-20">
+        <Reveal>
+          <div className="rounded-2xl border border-white/10 bg-[#0d1422] p-8 text-center md:p-10">
+            <h2 className="text-2xl font-bold">
+              View My CV
+            </h2>
+
+            <p className="mx-auto mt-4 max-w-2xl leading-7 text-gray-400">
+              You can review my CV to learn more about my education,
+              experience and technical skills.
+            </p>
+
+            <a
+              href="/cv-en.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-7 inline-flex rounded-xl bg-blue-600 px-6 py-3 font-semibold transition hover:bg-blue-500"
+            >
+              View CV ↗
+            </a>
+          </div>
+        </Reveal>
+      </section>
+
       {/* FOOTER */}
       <footer className="border-t border-white/10 px-6 py-8 text-center text-sm text-gray-500">
         © 2026 Hayrullah Demir. All rights reserved.

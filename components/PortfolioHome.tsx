@@ -81,6 +81,15 @@ export default function PortfolioHome({ locale }: PortfolioHomeProps) {
             >
               {isTr ? "İletişime Geç" : "Get in Touch"}
             </Link>
+
+            <a
+              href={isTr ? "/cv-tr.pdf" : "/cv-en.pdf"}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="button-hover rounded-lg border border-blue-500/40 px-6 py-3 font-medium text-blue-400 transition hover:bg-blue-500/10"
+            >
+              {isTr ? "CV'mi Görüntüle ↗" : "View My CV ↗"}
+            </a>
           </div>
         </div>
 
