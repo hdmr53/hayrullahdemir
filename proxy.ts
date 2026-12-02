@@ -1,7 +1,8 @@
 
+import { clerkMiddleware } from "@clerk/nextjs/server";
 import { NextRequest, NextResponse } from "next/server";
 
-export function proxy(request: NextRequest) {
+export default clerkMiddleware(async (_auth, request: NextRequest) => {
   const pathname = request.nextUrl.pathname;
 
   if (pathname === "/tr") {
@@ -14,13 +15,20 @@ export function proxy(request: NextRequest) {
   }
 
   const requestHeaders = new Headers(request.headers);
-  requestHeaders.set("x-locale", pathname === "/en" || pathname.startsWith("/en/") ? "en" : "tr");
+  requestHeaders.set(
+    "x-locale",
+    pathname === "/en" || pathname.startsWith("/en/") ? "en" : "tr"
+  );
 
   return NextResponse.next({
     request: { headers: requestHeaders },
   });
-}
+});
 
 export const config = {
-  matcher: ["/((?!api|_next|.*\\..*).*)"],
+  matcher: [
+    "/((?!api|_next|.*\\..*).*)",
+    "/(api|trpc)(.*)",
+    "/__clerk/(.*)",
+  ],
 };

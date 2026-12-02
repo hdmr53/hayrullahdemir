@@ -323,7 +323,7 @@ export default function AboutPage() {
         <Reveal>
           <div className="rounded-2xl border border-white/10 bg-[#0d1422] p-8 text-center md:p-10">
             <h2 className="text-2xl font-bold">
-              CV'mi İnceleyin
+              CV&apos;mi İnceleyin
             </h2>
 
             <p className="mx-auto mt-4 max-w-2xl leading-7 text-gray-400">
@@ -337,7 +337,7 @@ export default function AboutPage() {
               rel="noopener noreferrer"
               className="mt-7 inline-flex rounded-xl bg-blue-600 px-6 py-3 font-semibold transition hover:bg-blue-500"
             >
-              CV'yi Görüntüle ↗
+              CV&apos;yi Görüntüle ↗
             </a>
           </div>
         </Reveal>
